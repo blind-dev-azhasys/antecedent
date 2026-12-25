@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=77", "wheel"]
+requires = ["setuptools>=84.2.1", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -25,23 +25,23 @@ classifiers = [
   "Topic :: Text Processing :: Markup :: XML",
 ]
 dependencies = [
-  "pypdf>=5",
-  "pypdfium2>=4.30",
-  "python-docx>=1.1",
-  "icalendar>=6",
-  "holidays>=0.60",
+  "pypdf>=7.4.2",
+  "pypdfium2>=5.16.0",
+  "python-docx>=1.2.0",
+  "icalendar>=7.3.3",
+  "holidays>=0.111",
 ]
 
 [project.optional-dependencies]
 search = [
-  "patent-client-agents>=0.30",
-  "pyalex>=0.15",
+  "patent-client-agents>=0.32.0",
+  "pyalex>=0.21",
 ]
 dev = [
-  "pytest>=8",
-  "ruff>=0.8",
-  "pre-commit>=4",
-  "build>=1.2",
+  "pytest>=9.2.0",
+  "ruff>=0.17.8",
+  "pre-commit>=4.7.0",
+  "build>=1.6.1",
 ]
 
 [project.scripts]
