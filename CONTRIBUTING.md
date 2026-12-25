@@ -28,7 +28,7 @@ an invention. Only you can.
 You need Python 3.11 or later, Java 25 (for example Temurin 25), and `xmllint` and `xsltproc` from
 libxml2 and libxslt. For the PDF test you also need TeX Live with XeLaTeX:
 
-- Debian or Ubuntu: `apt-get install libxml2-utils xsltproc texlive-xetex texlive-latex-extra texlive-fonts-recommended fonts-dejavu`
+- Debian or Ubuntu: `apt-get install libxml2-utils xsltproc texlive-xetex texlive-latex-extra texlive-fonts-recommended fonts-dejavu fonts-texgyre`
 - macOS: xmllint and xsltproc ship with the system; install MacTeX for XeLaTeX.
 
 ```sh

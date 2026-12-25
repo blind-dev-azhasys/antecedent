@@ -184,7 +184,7 @@ Keep your workspace in a separate, private repository.
 | Saxon-HE 12.9, XML Calabash 3.1.4, BaseX 12.3 | XSLT 3.0, XProc, XQuery | `scripts/install-tools.sh` (into `.tools/`) |
 | xmllint, xsltproc | schema validation, XSLT 1.0 | `apt-get install libxml2-utils xsltproc`; ship with macOS |
 | WIPO ST.96 V10_0 schemas | validation | `scripts/fetch-schemas.sh` (into `.schemas/`, not redistributed here) |
-| XeLaTeX (TeX Live), fvextra, titlesec | `antecedent pdf` | `apt-get install texlive-xetex texlive-latex-extra texlive-fonts-recommended fonts-dejavu`; MacTeX |
+| XeLaTeX (TeX Live), fvextra, titlesec | `antecedent pdf` | `apt-get install texlive-xetex texlive-latex-extra texlive-fonts-recommended fonts-dejavu fonts-texgyre`; MacTeX |
 | patent-client-agents, pyalex | `antecedent search run/fetch` | `pip install 'antecedent[search]'` |
 
 The tools are found in this order:
