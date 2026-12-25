@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pat:ApplicationBody xmlns:com="http://www.wipo.int/standards/XMLSchema/ST96/Common" xmlns:pat="http://www.wipo.int/standards/XMLSchema/ST96/Patent" com:languageCode="en" com:receivingOffice="US" com:st96Version="V10_0" com:documentFileName="BIKE-2-specification.md">
+ <pat:Description>
+  <pat:InventionTitle com:languageCode="en">A BRUSH FOR CLEANING BICYCLE CHAINS</pat:InventionTitle>
+  <pat:TechnicalField>
+   <com:Heading com:headingLevelCode="H2">TECHNICAL FIELD</com:Heading>
+   <com:P com:pNumber="0001">The present disclosure relates to tools for cleaning roller chains, and in particular to a chain brush for bicycle chains.</com:P>
+  </pat:TechnicalField>
+  <pat:BackgroundArt>
+   <com:Heading com:headingLevelCode="H2">BACKGROUND</com:Heading>
+   <com:P com:pNumber="0002">Grit held in a bicycle chain wears the chain. A chain is usually cleaned with a rag or an open brush, which reaches only the outer plates.</com:P>
+  </pat:BackgroundArt>
+  <pat:InventionSummary>
+   <com:Heading com:headingLevelCode="H2">SUMMARY</com:Heading>
+   <com:P com:pNumber="0003">A chain brush comprises a housing with a slot for the chain and two rotating brushes inside the housing. The rotating brushes reach between the outer plates and the inner plates as the chain runs through the slot. The chain brush is meant to be used before a chain lubricant is applied; on dry roads, a chain cleaned this way and then lubricated ran about 300 km between applications.</com:P>
+  </pat:InventionSummary>
+  <pat:DrawingDescription>
+   <com:Heading com:headingLevelCode="H2">BRIEF DESCRIPTION OF THE DRAWINGS</com:Heading>
+   <com:P com:pNumber="0004">FIG. 1 is a perspective view of a chain brush 20 with a housing 22 and rotating brushes 24.</com:P>
+  </pat:DrawingDescription>
+  <pat:EmbodimentDescription>
+   <com:Heading com:headingLevelCode="H2">DETAILED DESCRIPTION</com:Heading>
+   <com:P com:pNumber="0005">The housing 22 is a two-part shell. Each of the rotating brushes 24 has nylon bristles about 8 mm long. The rider fills the housing 22 with a degreaser, closes it around the chain and turns the cranks backwards.</com:P>
+  </pat:EmbodimentDescription>
+ </pat:Description>
+ <pat:Claims>
+  <pat:Claim com:id="CLM-0001">
+   <pat:ClaimNumber>1</pat:ClaimNumber>
+   <pat:ClaimTypeCategory>Independent</pat:ClaimTypeCategory>
+   <pat:ClaimText>A chain brush comprising a housing having a slot for a bicycle chain and two rotating brushes inside the housing.</pat:ClaimText>
+  </pat:Claim>
+  <pat:Claim com:id="CLM-0002">
+   <pat:ClaimNumber>2</pat:ClaimNumber>
+   <pat:ClaimTypeCategory>Dependent</pat:ClaimTypeCategory>
+   <pat:ClaimText>The chain brush of <pat:ClaimReference com:idrefs="CLM-0001">claim 1</pat:ClaimReference>, wherein the rotating brushes have nylon bristles.</pat:ClaimText>
+  </pat:Claim>
+ </pat:Claims>
+ <pat:Abstract>
+  <com:P>A chain brush comprises a housing with a slot for a bicycle chain and two rotating brushes that reach between the plates of the chain.</com:P>
+ </pat:Abstract>
+</pat:ApplicationBody>

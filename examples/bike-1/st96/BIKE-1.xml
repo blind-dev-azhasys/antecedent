@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pat:ApplicationBody xmlns:com="http://www.wipo.int/standards/XMLSchema/ST96/Common" xmlns:pat="http://www.wipo.int/standards/XMLSchema/ST96/Patent" xmlns:tbl="http://www.oasis-open.org/tables/exchange/1.0" com:languageCode="en" com:receivingOffice="US" com:st96Version="V10_0" com:documentFileName="BIKE-1-specification.md">
+ <pat:Description>
+  <pat:InventionTitle com:languageCode="en">A LUBRICANT FOR BICYCLE CHAINS</pat:InventionTitle>
+  <com:Heading com:headingLevelCode="H2">CROSS-REFERENCE TO RELATED APPLICATIONS</com:Heading>
+  <com:P com:pNumber="0001">Not applicable.</com:P>
+  <pat:TechnicalField>
+   <com:Heading com:headingLevelCode="H2">TECHNICAL FIELD</com:Heading>
+   <com:P com:pNumber="0002">The present disclosure relates to lubricants for roller chains, and in particular to a chain lubricant for bicycle chains that is applied wet and dries to a wax film.</com:P>
+  </pat:TechnicalField>
+  <pat:BackgroundArt>
+   <com:Heading com:headingLevelCode="H2">BACKGROUND</com:Heading>
+   <com:P com:pNumber="0003">A bicycle chain runs exposed to dust, water and grit. Oil-based lubricants stay wet and hold grit, which wears the pins and rollers of the chain. Hot-melt waxes stay clean but must be applied by immersing the removed chain in molten wax, which few riders do.</com:P>
+   <com:P com:pNumber="0004">There is therefore a need for a chain lubricant that goes on as easily as oil and stays as clean as wax.</com:P>
+  </pat:BackgroundArt>
+  <pat:InventionSummary>
+   <com:Heading com:headingLevelCode="H2">SUMMARY</com:Heading>
+   <com:P com:pNumber="0005">A chain lubricant comprises a paraffin wax, a carrier solvent and a friction modifier. The paraffin wax makes up 20 to 40 percent of the chain lubricant by weight. The carrier solvent carries the paraffin wax into the gaps between the pins and the rollers and then evaporates, leaving a dry wax film.</com:P>
+   <com:P com:pNumber="0006">In some embodiments, the friction modifier is tungsten disulfide. In some embodiments, the chain lubricant further comprises a corrosion inhibitor.</com:P>
+   <com:P com:pNumber="0007">A method of lubricating a bicycle chain comprises cleaning the chain with a degreaser, applying the chain lubricant to the chain, and letting the carrier solvent evaporate before riding.</com:P>
+  </pat:InventionSummary>
+  <pat:DrawingDescription>
+   <com:Heading com:headingLevelCode="H2">BRIEF DESCRIPTION OF THE DRAWINGS</com:Heading>
+   <com:P com:pNumber="0008">FIG. 1 is a side view of a bicycle chain 10 and an applicator 12 according to an embodiment.</com:P>
+   <com:P com:pNumber="0009">FIG. 2 is a section through the applicator 12, showing a felt wick 14 and a reservoir 16.</com:P>
+  </pat:DrawingDescription>
+  <pat:EmbodimentDescription>
+   <com:Heading com:headingLevelCode="H2">DETAILED DESCRIPTION</com:Heading>
+   <com:Heading com:headingLevelCode="H3">Composition</com:Heading>
+   <com:P com:pNumber="0010">Table 1 gives the composition of one embodiment of the chain lubricant, by weight.</com:P>
+   <com:P><com:Table><com:IPOASISTable com:tableNumber="1"><com:TableGroup tbl:cols="3"><tbl:colspec tbl:colnum="1" tbl:colname="c1" /><tbl:colspec tbl:colnum="2" tbl:colname="c2" /><tbl:colspec tbl:colnum="3" tbl:colname="c3" /><com:TableHead><com:Row><com:Entry>Component</com:Entry><com:Entry>Share by weight</com:Entry><com:Entry>Role</com:Entry></com:Row></com:TableHead><com:TableBody><com:Row><com:Entry>Paraffin wax</com:Entry><com:Entry>30%</com:Entry><com:Entry>forms the dry film</com:Entry></com:Row><com:Row><com:Entry>Carrier solvent (isoparaffin)</com:Entry><com:Entry>62%</com:Entry><com:Entry>carries the wax into the chain, then evaporates</com:Entry></com:Row><com:Row><com:Entry>Tungsten disulfide</com:Entry><com:Entry>5%</com:Entry><com:Entry>friction modifier</com:Entry></com:Row><com:Row><com:Entry>Corrosion inhibitor</com:Entry><com:Entry>3%</com:Entry><com:Entry>protects the pins and rollers</com:Entry></com:Row></com:TableBody></com:TableGroup></com:IPOASISTable></com:Table></com:P>
+   <com:P com:pNumber="0011">The paraffin wax has a melting point of 58 to 62 degrees Celsius. The carrier solvent is an isoparaffin that evaporates within 30 minutes at 20 degrees Celsius, so that the chain may be ridden on the same day. The friction modifier is tungsten disulfide powder with a particle size below 2 micrometres. The corrosion inhibitor may be a calcium sulfonate.</com:P>
+   <com:P com:pNumber="0012">As used herein, "drip interval" means the distance ridden between two applications of the chain lubricant.</com:P>
+   <com:Heading com:headingLevelCode="H3">Applicator</com:Heading>
+   <com:P com:pNumber="0013">Referring to FIG. 1 and FIG. 2, an applicator 12 holds the chain lubricant in a reservoir 16. A felt wick 14 draws the chain lubricant from the reservoir 16 and touches the bicycle chain 10 as the rider turns the cranks backwards. The felt wick 14 meters the chain lubricant, so that each link receives about the same amount.</com:P>
+   <com:Heading com:headingLevelCode="H3">Drip interval</com:Heading>
+   <com:P com:pNumber="0014">The drip interval depends on the riding conditions. A cycling computer may remind the rider when the next application is due, for example with the following routine:</com:P>
+   <com:P>def drip_interval_km(wet_roads: bool) -&gt; int:<com:Br />    """Distance between two applications of the chain lubricant."""<com:Br />    return 150 if wet_roads else 300</com:P>
+   <com:P com:pNumber="0015">On dry roads the drip interval of the embodiment of Table 1 was about 300 km; on wet roads about 150 km.</com:P>
+   <com:Heading com:headingLevelCode="H3">Method</com:Heading>
+   <com:P com:pNumber="0016">To lubricate the bicycle chain 10, the rider first cleans the chain with a degreaser and lets it dry. The rider then applies the chain lubricant with the applicator 12, turning the cranks backwards for three full turns. The rider finally waits until the carrier solvent has evaporated before riding.</com:P>
+  </pat:EmbodimentDescription>
+ </pat:Description>
+ <pat:Claims>
+  <pat:Claim com:id="CLM-0001">
+   <pat:ClaimNumber>1</pat:ClaimNumber>
+   <pat:ClaimTypeCategory>Independent</pat:ClaimTypeCategory>
+   <pat:ClaimText>A chain lubricant comprising a paraffin wax, a carrier solvent and a friction modifier, wherein the paraffin wax makes up 20 to 40 percent of the chain lubricant by weight.</pat:ClaimText>
+  </pat:Claim>
+  <pat:Claim com:id="CLM-0002">
+   <pat:ClaimNumber>2</pat:ClaimNumber>
+   <pat:ClaimTypeCategory>Dependent</pat:ClaimTypeCategory>
+   <pat:ClaimText>The chain lubricant of <pat:ClaimReference com:idrefs="CLM-0001">claim 1</pat:ClaimReference>, wherein the friction modifier is tungsten disulfide.</pat:ClaimText>
+  </pat:Claim>
+  <pat:Claim com:id="CLM-0003">
+   <pat:ClaimNumber>3</pat:ClaimNumber>
+   <pat:ClaimTypeCategory>Dependent</pat:ClaimTypeCategory>
+   <pat:ClaimText>The chain lubricant of <pat:ClaimReference com:idrefs="CLM-0001">claim 1</pat:ClaimReference>, wherein the carrier solvent evaporates within 30 minutes at 20 degrees Celsius.</pat:ClaimText>
+  </pat:Claim>
+  <pat:Claim com:id="CLM-0004">
+   <pat:ClaimNumber>4</pat:ClaimNumber>
+   <pat:ClaimTypeCategory>Dependent</pat:ClaimTypeCategory>
+   <pat:ClaimText>The chain lubricant of <pat:ClaimReference com:idrefs="CLM-0002 CLM-0003">claim 2 or 3</pat:ClaimReference>, further comprising a corrosion inhibitor.</pat:ClaimText>
+  </pat:Claim>
+  <pat:Claim com:id="CLM-0005">
+   <pat:ClaimNumber>5</pat:ClaimNumber>
+   <pat:ClaimTypeCategory>Independent</pat:ClaimTypeCategory>
+   <pat:ClaimText>A method of lubricating a bicycle chain, the method comprising:
+<pat:ClaimText>cleaning the bicycle chain with a degreaser;</pat:ClaimText>
+<pat:ClaimText>applying a chain lubricant comprising a paraffin wax and a carrier solvent to the bicycle chain; and</pat:ClaimText>
+<pat:ClaimText>letting the carrier solvent evaporate before riding.</pat:ClaimText>
+</pat:ClaimText>
+  </pat:Claim>
+  <pat:Claim com:id="CLM-0006">
+   <pat:ClaimNumber>6</pat:ClaimNumber>
+   <pat:ClaimTypeCategory>Dependent</pat:ClaimTypeCategory>
+   <pat:ClaimText>The method of <pat:ClaimReference com:idrefs="CLM-0005">claim 5</pat:ClaimReference>, wherein the chain lubricant is applied with a felt wick.</pat:ClaimText>
+  </pat:Claim>
+ </pat:Claims>
+ <pat:Abstract>
+  <com:P>A chain lubricant for bicycle chains comprises a paraffin wax, a carrier solvent and a friction modifier. The paraffin wax makes up 20 to 40 percent of the lubricant by weight. The carrier solvent carries the wax into the chain and evaporates, leaving a dry wax film that holds little grit.</com:P>
+ </pat:Abstract>
+</pat:ApplicationBody>

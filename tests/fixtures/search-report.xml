@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A made-up ST.96 search report for the made-up application BIKE-1. Every citation is invented. -->
+<pat:SearchReport xmlns:com="http://www.wipo.int/standards/XMLSchema/ST96/Common" xmlns:pat="http://www.wipo.int/standards/XMLSchema/ST96/Patent" com:st96Version="V10_0" com:languageCode="en" pat:searchKindCategory="National search">
+   <pat:ApplicationIdentification>
+      <com:IPOfficeCode>US</com:IPOfficeCode>
+      <com:ApplicationNumber>
+         <com:ApplicationNumberText>63/000,001</com:ApplicationNumberText>
+      </com:ApplicationNumber>
+      <com:ApplicantFileReference>BIKE-1</com:ApplicantFileReference>
+      <pat:FilingDate>2026-12-28</pat:FilingDate>
+   </pat:ApplicationIdentification>
+   <pat:ApplicantBag>
+      <pat:Applicant>
+         <com:Contact>
+            <com:Name>
+               <com:PersonName>
+                  <com:PersonStructuredName>
+                     <com:FirstName>Ada</com:FirstName>
+                     <com:LastName>Example</com:LastName>
+                  </com:PersonStructuredName>
+               </com:PersonName>
+            </com:Name>
+         </com:Contact>
+      </pat:Applicant>
+   </pat:ApplicantBag>
+   <pat:SearchCompleteDate>2026-12-24</pat:SearchCompleteDate>
+   <com:MailDate>2026-12-24</com:MailDate>
+   <pat:ReportBasis>
+      <pat:LanguageBasis>
+         <pat:FilingLanguageIndicator>true</pat:FilingLanguageIndicator>
+      </pat:LanguageBasis>
+   </pat:ReportBasis>
+   <pat:EstablishedInventionTitle>
+      <pat:InventionTitle com:languageCode="en">A LUBRICANT FOR BICYCLE CHAINS</pat:InventionTitle>
+   </pat:EstablishedInventionTitle>
+   <pat:SearchData>
+      <pat:PatentClassificationBag>
+         <pat:CPCClassificationBag>
+            <pat:SearchFieldCPCSymbolText>B62J 31/00</pat:SearchFieldCPCSymbolText>
+            <pat:SearchFieldCPCSymbolText>C10M 101/00</pat:SearchFieldCPCSymbolText>
+         </pat:CPCClassificationBag>
+      </pat:PatentClassificationBag>
+      <pat:SearchFieldBag>
+         <pat:SearchedMinimumDocumentation>
+            <pat:IPCClassification>
+               <com:Edition>2026.01</com:Edition>
+               <pat:MainClassification>B62J</pat:MainClassification>
+            </pat:IPCClassification>
+         </pat:SearchedMinimumDocumentation>
+         <pat:SearchedMinimumDocumentation>
+            <pat:IPCClassification>
+               <com:Edition>2026.01</com:Edition>
+               <pat:MainClassification>C10M</pat:MainClassification>
+            </pat:IPCClassification>
+         </pat:SearchedMinimumDocumentation>
+         <pat:SearchedDatabase>
+            <pat:DatabaseName>Google Patents (with Google Scholar)</pat:DatabaseName>
+            <pat:DatabaseQueryText>bicycle chain wax lubricant (run 2026-12-24T19:39:41Z)</pat:DatabaseQueryText>
+            <pat:FoundDocumentQuantity>1234</pat:FoundDocumentQuantity>
+            <pat:ViewedDocumentQuantity>10</pat:ViewedDocumentQuantity>
+            <pat:SearchSystemName>patent-client-agents (recorded answer)</pat:SearchSystemName>
+            <pat:ReferenceCitationSequenceNumber>1 2 3 4 5 6 7 8 9 10</pat:ReferenceCitationSequenceNumber>
+         </pat:SearchedDatabase>
+         <pat:SearchedDatabase>
+            <pat:DatabaseName>OpenAlex</pat:DatabaseName>
+            <pat:DatabaseQueryText>bicycle chain lubricant (run 2026-12-24T19:40:34Z)</pat:DatabaseQueryText>
+            <pat:FoundDocumentQuantity>42</pat:FoundDocumentQuantity>
+            <pat:ViewedDocumentQuantity>5</pat:ViewedDocumentQuantity>
+            <pat:SearchSystemName>pyalex (recorded answer)</pat:SearchSystemName>
+            <pat:ReferenceCitationSequenceNumber>11 12 13 14 15</pat:ReferenceCitationSequenceNumber>
+         </pat:SearchedDatabase>
+      </pat:SearchFieldBag>
+      <pat:ReferenceCitationBag>
+         <pat:ReferenceCitation com:sequenceNumber="1" pat:citedPhaseCategory="Search" pat:citingPartyCategory="Applicant"><com:PatentCitation>
+               <com:CitedPatentDocumentIdentification>
+                  <com:IPOfficeCode>US</com:IPOfficeCode>
+                  <com:DocumentNumber>4567890</com:DocumentNumber>
+                  <com:PatentDocumentKindCode>A</com:PatentDocumentKindCode>
+                  <com:PatentDocumentDate>1986-02-04</com:PatentDocumentDate>
+               </com:CitedPatentDocumentIdentification>
+            </com:PatentCitation><pat:DocumentRelevanceBag><pat:DocumentRelevance><pat:CitationCategoryCode>X</pat:CitationCategoryCode>
+      <pat:RelatedClaimBag><pat:ClaimNumber>1</pat:ClaimNumber></pat:RelatedClaimBag></pat:DocumentRelevance></pat:DocumentRelevanceBag><pat:CitedPassageBag><pat:CitedPassage>
+      <pat:PassageRangeBag><pat:PassageRange>
+        <pat:PassageRangeStart><pat:PassageLocation pat:passageLocationCategory="Column">3</pat:PassageLocation><pat:PassageLocation pat:passageLocationCategory="Line">12</pat:PassageLocation></pat:PassageRangeStart>
+        <pat:PassageRangeEnd><pat:PassageLocation pat:passageLocationCategory="Column">4</pat:PassageLocation><pat:PassageLocation pat:passageLocationCategory="Line">30</pat:PassageLocation></pat:PassageRangeEnd>
+      </pat:PassageRange></pat:PassageRangeBag>
+      <pat:PassageRelevanceBag><pat:PassageRelevance><pat:CitationCategoryCode>X</pat:CitationCategoryCode>
+        <pat:RelatedClaimBag><pat:ClaimNumber>1</pat:ClaimNumber></pat:RelatedClaimBag></pat:PassageRelevance></pat:PassageRelevanceBag>
+    </pat:CitedPassage></pat:CitedPassageBag><com:CommentText>Chain oiler with a felt pad (made up). https://patents.example.invalid/US4567890A Assessment of 2026-12-24: Claim 1: the chain at col. 3 l. 12; the lubricant at col. 4 l. 30.</com:CommentText></pat:ReferenceCitation>
+         <pat:ReferenceCitation com:sequenceNumber="2" pat:citedPhaseCategory="Search" pat:citingPartyCategory="Applicant">
+            <com:NPLCitation>
+               <com:NPLCitationText>Lubrication basics for exposed chains (2019). https://scholar.example.invalid/2</com:NPLCitationText>
+            </com:NPLCitation>
+         </pat:ReferenceCitation>
+         <pat:ReferenceCitation com:sequenceNumber="3" pat:citedPhaseCategory="Search" pat:citingPartyCategory="Applicant">
+            <com:NPLCitation>
+               <com:NPLCitationText>A survey of chain waxes (2023). https://scholar.example.invalid/3</com:NPLCitationText>
+            </com:NPLCitation>
+         </pat:ReferenceCitation>
+         <pat:ReferenceCitation com:sequenceNumber="4" pat:citedPhaseCategory="Search" pat:citingPartyCategory="Applicant">
+            <com:NPLCitation>
+               <com:NPLCitationText>Field notes on drip-feed oilers (2022). https://scholar.example.invalid/4</com:NPLCitationText>
+            </com:NPLCitation>
+         </pat:ReferenceCitation>
+         <pat:ReferenceCitation com:sequenceNumber="5" pat:citedPhaseCategory="Search" pat:citingPartyCategory="Applicant">
+            <com:NPLCitation>
+               <com:NPLCitationText>Applied tribology of roller chains (2017). https://scholar.example.invalid/5</com:NPLCitationText>
+            </com:NPLCitation>
+         </pat:ReferenceCitation>
+         <pat:ReferenceCitation com:sequenceNumber="6" pat:citedPhaseCategory="Search" pat:citingPartyCategory="Applicant">
+            <com:NPLCitation>
+               <com:NPLCitationText>Grit retention in wet chain films (2023). https://scholar.example.invalid/6</com:NPLCitationText>
+            </com:NPLCitation>
+         </pat:ReferenceCitation>
+         <pat:ReferenceCitation com:sequenceNumber="7" pat:citedPhaseCategory="Search" pat:citingPartyCategory="Applicant">
+            <com:NPLCitation>
+               <com:NPLCitationText>A review of renewable &lt;b&gt;lubricant &lt;/b&gt;components (2023). https://scholar.example.invalid/7</com:NPLCitationText>
+            </com:NPLCitation>
+         </pat:ReferenceCitation>
+         <pat:ReferenceCitation com:sequenceNumber="8" pat:citedPhaseCategory="Search" pat:citingPartyCategory="Applicant">
+            <com:NPLCitation>
+               <com:NPLCitationText>Recycling used &lt;b&gt;lubricating &lt;/b&gt;oils (2014). https://scholar.example.invalid/8</com:NPLCitationText>
+            </com:NPLCitation>
+         </pat:ReferenceCitation>
+         <pat:ReferenceCitation com:sequenceNumber="9" pat:citedPhaseCategory="Search" pat:citingPartyCategory="Applicant">
+            <com:NPLCitation>
+               <com:NPLCitationText>Environmental impact of chain &lt;b&gt;lubricants&lt;/b&gt; (2016). https://scholar.example.invalid/9</com:NPLCitationText>
+            </com:NPLCitation>
+         </pat:ReferenceCitation>
+         <pat:ReferenceCitation com:sequenceNumber="10" pat:citedPhaseCategory="Search" pat:citingPartyCategory="Applicant">
+            <com:PatentCitation>
+               <com:CitedPatentDocumentIdentification>
+                  <com:IPOfficeCode>US</com:IPOfficeCode>
+                  <com:DocumentNumber>10123456</com:DocumentNumber>
+                  <com:PatentDocumentKindCode>B2</com:PatentDocumentKindCode>
+                  <com:PatentDocumentDate>2018-11-13</com:PatentDocumentDate>
+               </com:CitedPatentDocumentIdentification>
+            </com:PatentCitation>
+            <com:CommentText>Gear oil with an additive package (made up) &amp;hellip;. https://patents.example.invalid/US10123456B2</com:CommentText>
+         </pat:ReferenceCitation>
+         <pat:ReferenceCitation com:sequenceNumber="11" pat:citedPhaseCategory="Search" pat:citingPartyCategory="Applicant">
+            <com:NPLCitation>
+               <com:NPLCitationText>Rowan Sprocket. The performance of renewable chain lubricants. Imaginary University Repository. 2015-05-01. https://openalex.example.invalid/W11</com:NPLCitationText>
+            </com:NPLCitation>
+         </pat:ReferenceCitation>
+         <pat:ReferenceCitation com:sequenceNumber="12" pat:citedPhaseCategory="Search" pat:citingPartyCategory="Applicant">
+            <com:NPLCitation>
+               <com:NPLCitationText>Kim Derailleur, Lee Cassette. Lubricant performance in roller chains. Journal of Imaginary Tribology, vol. 29, no. 1, p. 6. 2026-01-23. https://doi.example.invalid/10.0000/chain.12</com:NPLCitationText>
+            </com:NPLCitation>
+         </pat:ReferenceCitation>
+         <pat:ReferenceCitation com:sequenceNumber="13" pat:citedPhaseCategory="Search" pat:citingPartyCategory="Applicant">
+            <com:NPLCitation>
+               <com:NPLCitationText>Sam Freewheel. Effects of different lubricants on chains: a made-up study. Made-up Journal of Cycling, vol. 10, no. 2. 2021-09-22. https://openalex.example.invalid/W13</com:NPLCitationText>
+            </com:NPLCitation>
+         </pat:ReferenceCitation>
+         <pat:ReferenceCitation com:sequenceNumber="14" pat:citedPhaseCategory="Search" pat:citingPartyCategory="Applicant">
+            <com:NPLCitation>
+               <com:NPLCitationText>Alex Kettenblatt. Plant-oil lubricant for reducing chain wear. Imaginary Institutional Repository. 2024-08-20. https://openalex.example.invalid/W14</com:NPLCitationText>
+            </com:NPLCitation>
+         </pat:ReferenceCitation>
+         <pat:ReferenceCitation com:sequenceNumber="15" pat:citedPhaseCategory="Search" pat:citingPartyCategory="Applicant">
+            <com:NPLCitation>
+               <com:NPLCitationText>J. Q. Pedalton et al.. Guidance on testing chain lubricants. 2023-04-17. https://doi.example.invalid/10.0000/chain.15</com:NPLCitationText>
+            </com:NPLCitation>
+         </pat:ReferenceCitation>
+      </pat:ReferenceCitationBag>
+   </pat:SearchData>
+</pat:SearchReport>

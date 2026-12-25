@@ -1,0 +1,85 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "antecedent"
+dynamic = ["version"]
+description = "Draft, check, file and research patent applications as standard XML (WIPO ST.96, ISO Schematron, XProc, W3C PROV-XML)."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "src/antecedent/xml/vendor/schxslt2/LICENSE"]
+authors = [{ name = "The Antecedent Authors" }]
+requires-python = ">=3.11"
+keywords = ["patent", "ST.96", "WIPO", "USPTO", "XML", "XSLT", "XProc", "Schematron", "prior art"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Legal Industry",
+  "Operating System :: MacOS",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Text Processing :: Markup :: XML",
+]
+dependencies = [
+  "pypdf>=5",
+  "pypdfium2>=4.30",
+  "python-docx>=1.1",
+  "icalendar>=6",
+  "holidays>=0.60",
+]
+
+[project.optional-dependencies]
+search = [
+  "patent-client-agents>=0.30",
+  "pyalex>=0.15",
+]
+dev = [
+  "pytest>=8",
+  "ruff>=0.8",
+  "pre-commit>=4",
+  "build>=1.2",
+]
+
+[project.scripts]
+antecedent = "antecedent.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "antecedent.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+antecedent = [
+  "xml/*.xsl", "xml/*.sch", "xml/*.xq", "xml/*.xpl",
+  "xml/schemas/prov/*.xsd",
+  "xml/vendor/schxslt2/*",
+  "xml/vendor/uspto/*",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+  "e2e: end-to-end tests that run the antecedent command on a copy of examples/ (needs Java, the tools and the schemas)",
+  "tools: needs the external tools (Saxon-HE, XML Calabash, BaseX, xmllint) and the ST.96 schemas",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003", "SIM108", "E501", "UP031"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["RUF012"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["antecedent"]

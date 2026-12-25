@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A made-up, minimal ST.96 body (title and two claims) for the record tests. -->
+<pat:ApplicationBody xmlns:pat="http://www.wipo.int/standards/XMLSchema/ST96/Patent" xmlns:com="http://www.wipo.int/standards/XMLSchema/ST96/Common"><pat:Description><pat:InventionTitle>A LUBRICANT FOR BICYCLE CHAINS</pat:InventionTitle></pat:Description><pat:Claims><pat:Claim><pat:ClaimNumber>1</pat:ClaimNumber></pat:Claim><pat:Claim><pat:ClaimNumber>2</pat:ClaimNumber></pat:Claim></pat:Claims></pat:ApplicationBody>

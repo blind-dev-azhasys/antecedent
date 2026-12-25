@@ -1,0 +1,32 @@
+name: Feature request
+description: Suggest a rule, a command, an office or a standard Antecedent should support.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not describe a real, unfiled invention here**, not even in outline. Use a made-up
+        example (a bicycle part, a kitchen tool, …) to show what you need.
+  - type: checkboxes
+    id: confidentiality
+    attributes:
+      label: Confidentiality
+      options:
+        - label: This report contains no unfiled patent text (only made-up examples).
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do, and what gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you propose
+      description: The command, rule or output you would like. Name the standard or the office rule (e.g. 37 CFR 1.84, WIPO ST.96 element) where one applies.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you considered

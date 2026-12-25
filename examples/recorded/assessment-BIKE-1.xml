@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A made-up assessment of citation 1 in the example's search report, for antecedent search assess. -->
+<pat:ReferenceCitationBag xmlns:pat="http://www.wipo.int/standards/XMLSchema/ST96/Patent"
+                          xmlns:com="http://www.wipo.int/standards/XMLSchema/ST96/Common">
+  <pat:ReferenceCitation com:sequenceNumber="1">
+    <pat:DocumentRelevanceBag><pat:DocumentRelevance>
+      <pat:CitationCategoryCode>A</pat:CitationCategoryCode>
+      <pat:RelatedClaimBag><pat:ClaimNumber>1</pat:ClaimNumber></pat:RelatedClaimBag>
+    </pat:DocumentRelevance></pat:DocumentRelevanceBag>
+    <pat:CitedPassageBag><pat:CitedPassage>
+      <pat:PassageRangeBag><pat:PassageRange>
+        <pat:PassageRangeStart>
+          <pat:PassageLocation pat:passageLocationCategory="Column">2</pat:PassageLocation>
+          <pat:PassageLocation pat:passageLocationCategory="Line">15</pat:PassageLocation>
+        </pat:PassageRangeStart>
+        <pat:PassageRangeEnd>
+          <pat:PassageLocation pat:passageLocationCategory="Column">3</pat:PassageLocation>
+          <pat:PassageLocation pat:passageLocationCategory="Line">40</pat:PassageLocation>
+        </pat:PassageRangeEnd>
+      </pat:PassageRange></pat:PassageRangeBag>
+      <pat:PassageRelevanceBag><pat:PassageRelevance>
+        <pat:CitationCategoryCode>A</pat:CitationCategoryCode>
+        <pat:RelatedClaimBag><pat:ClaimNumber>1</pat:ClaimNumber></pat:RelatedClaimBag>
+      </pat:PassageRelevance></pat:PassageRelevanceBag>
+    </pat:CitedPassage></pat:CitedPassageBag>
+    <com:CommentText>Claim 1: a wax emulsion in water, not a solvent carrier; no friction modifier. Background only.</com:CommentText>
+  </pat:ReferenceCitation>
+</pat:ReferenceCitationBag>

@@ -1,0 +1,16 @@
+{
+ "_comment": "A made-up document in the shape patent-client-agents returns, for the example and the tests.",
+ "patent_number": "US20200123456A1",
+ "kind_code": "A1",
+ "title": "Chain applicator with metering wick",
+ "abstract": "An applicator meters lubricant onto a chain through a wick.",
+ "filing_date": "2019-10-15",
+ "priority_date": "2018-10-16",
+ "publication_date": "2020-04-23",
+ "grant_date": null,
+ "original_assignee": null,
+ "inventors": ["Sam Freewheel"],
+ "claims": ["1. An applicator for a chain comprising a reservoir and a wick."],
+ "description": "A reservoir feeds a wick that touches the chain.",
+ "pdf_url": null
+}

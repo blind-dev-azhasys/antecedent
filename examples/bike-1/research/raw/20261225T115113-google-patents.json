@@ -1,0 +1,40 @@
+{
+ "source": "google-patents",
+ "query": "chain wax lubricant",
+ "cpc": [],
+ "run_at": "2026-12-25T11:51:13+00:00",
+ "_comment": "A made-up answer in the shape patent-client-agents returns from Google Patents, for the example and the tests. Titles, names and addresses are invented.",
+ "database": "Google Patents (with Google Scholar)",
+ "system": "patent-client-agents (recorded answer)",
+ "total": 1234,
+ "request": "https://patents.example.invalid/?q=chain+wax+lubricant",
+ "results": [
+  {
+   "result_type": "patent",
+   "publication_number": "US9876543B2",
+   "publication_date": "2018-01-09",
+   "title": "Drip-feed wax emulsion for roller chains",
+   "detail_url": "https://patents.example.invalid/US9876543B2"
+  },
+  {
+   "result_type": "patent",
+   "publication_number": "EP3456789A1",
+   "publication_date": "2019-03-20",
+   "title": "Solvent-borne paraffin dressing for drive chains",
+   "detail_url": "https://patents.example.invalid/EP3456789A1"
+  },
+  {
+   "result_type": "patent",
+   "publication_number": "US20200123456A1",
+   "publication_date": "2020-04-23",
+   "title": "Chain applicator with metering wick",
+   "detail_url": "https://patents.example.invalid/US20200123456A1"
+  },
+  {
+   "result_type": "scholar",
+   "title": "Dry-film lubricants for exposed chain drives",
+   "publication_date": "2017",
+   "detail_url": "https://scholar.example.invalid/1001"
+  }
+ ]
+}

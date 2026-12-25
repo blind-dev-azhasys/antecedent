@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A made-up example workspace: two applications about bicycle chains. dir is relative to this file. -->
+<applications>
+  <application id="BIKE-1" dir="bike-1"/>
+  <application id="BIKE-2" dir="bike-2"/>
+</applications>

@@ -1,0 +1,45 @@
+# pre-commit hooks: https://pre-commit.com
+# Install once with:  pip install -e '.[dev]' && pre-commit install
+# Run on everything:  pre-commit run --all-files
+# Third-party files are kept byte for byte as published (see NOTICE).
+exclude: '^src/antecedent/xml/(schemas|vendor)/'
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      - id: gitleaks
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.8
+    hooks:
+      - id: ruff-check
+        args: [--fix]
+      - id: ruff-format
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: trailing-whitespace
+        exclude: '\.(pdf|docx)$'
+      - id: end-of-file-fixer
+        exclude: '\.(pdf|docx)$|^scripts/xmlcalabash\.lock$'
+      - id: check-yaml
+      - id: check-xml
+        types: [file]
+        files: '\.(xml|xsd|xsl|sch|xpl)$'
+      - id: check-toml
+      - id: check-added-large-files
+        args: [--maxkb=1024]
+      - id: check-merge-conflict
+      - id: check-executables-have-shebangs
+      - id: mixed-line-ending
+        args: [--fix=lf]
+
+  - repo: local
+    hooks:
+      - id: pytest-unit
+        name: pytest (pure-Python unit tests)
+        entry: python -m pytest -q -m "not e2e and not tools" tests/unit
+        language: system
+        pass_filenames: false
+        types: [python]

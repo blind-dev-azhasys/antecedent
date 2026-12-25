@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Downloaded tools and schemas (scripts/install-tools.sh, scripts/fetch-schemas.sh)
+.tools/
+.schemas/
+
+# Antecedent outputs in any workspace, including examples/
+**/build/
+e2e-output/
+
+# Editors and systems
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# LaTeX leftovers
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz

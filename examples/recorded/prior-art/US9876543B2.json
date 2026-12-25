@@ -1,0 +1,16 @@
+{
+ "_comment": "A made-up document in the shape patent-client-agents returns, for the example and the tests.",
+ "patent_number": "US9876543B2",
+ "kind_code": "B2",
+ "title": "Drip-feed wax emulsion for roller chains",
+ "abstract": "A wax emulsion is dripped onto a roller chain from a bottle.",
+ "filing_date": "2016-05-02",
+ "priority_date": "2016-05-02",
+ "publication_date": "2018-01-09",
+ "grant_date": "2018-01-09",
+ "original_assignee": "Example Chainworks Ltd",
+ "inventors": ["Jo Q. Pedalton"],
+ "claims": ["1. A wax emulsion for a roller chain, comprising water, a paraffin wax and an emulsifier."],
+ "description": "A wax emulsion comprising water, a paraffin wax and an emulsifier is dripped onto a roller chain.",
+ "pdf_url": "https://patents.example.invalid/US9876543B2.pdf"
+}

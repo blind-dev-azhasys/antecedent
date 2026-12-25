@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Made-up claims with known antecedent-basis and support problems, for the claim-wording tests. -->
+<pat:ApplicationBody xmlns:pat="http://www.wipo.int/standards/XMLSchema/ST96/Patent"
+                     xmlns:com="http://www.wipo.int/standards/XMLSchema/ST96/Common">
+ <pat:Description>
+  <com:P com:pNumber="0001">A chain is cleaned and kept in a chain bath. A felt wick oils each cleaned chain.</com:P>
+ </pat:Description>
+ <pat:Claims>
+  <pat:Claim com:id="CLM-0001"><pat:ClaimNumber>1</pat:ClaimNumber>
+   <pat:ClaimText>A method comprising: cleaning a chain; dipping the chain in the chain bath; and oiling the chain with a felt wick.</pat:ClaimText></pat:Claim>
+  <pat:Claim com:id="CLM-0002"><pat:ClaimNumber>2</pat:ClaimNumber>
+   <pat:ClaimText>The method of <pat:ClaimReference com:idrefs="CLM-0001">claim 1</pat:ClaimReference>, wherein the cleaned chain is oiled by the second wick.</pat:ClaimText></pat:Claim>
+  <pat:Claim com:id="CLM-0003"><pat:ClaimNumber>3</pat:ClaimNumber>
+   <pat:ClaimText>The method of <pat:ClaimReference com:idrefs="CLM-0001">claim 1</pat:ClaimReference>, further comprising writing a service record; wherein the service record names the felt wick.</pat:ClaimText></pat:Claim>
+  <pat:Claim com:id="CLM-0004"><pat:ClaimNumber>4</pat:ClaimNumber>
+   <pat:ClaimText>A system comprising one or more pumps configured to clean chains, wherein the chains are oiled by the pumps.</pat:ClaimText></pat:Claim>
+  <pat:Claim com:id="CLM-0005"><pat:ClaimNumber>5</pat:ClaimNumber>
+   <pat:ClaimText>The method of any one of <pat:ClaimReference com:idrefs="CLM-0003 CLM-0004">claims 3 or 4</pat:ClaimReference>, wherein the service record is kept.</pat:ClaimText></pat:Claim>
+ </pat:Claims>
+</pat:ApplicationBody>

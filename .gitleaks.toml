@@ -1,0 +1,69 @@
+# Gitleaks configuration for Antecedent: https://github.com/gitleaks/gitleaks
+# Copyright 2026 The Antecedent Authors
+# SPDX-License-Identifier: Apache-2.0
+#
+# Starts from gitleaks' default rules (private keys, cloud and API tokens, passwords in URLs, …)
+# and adds a few rules for this project. Run locally:  gitleaks git --config .gitleaks.toml
+# (pre-commit runs it on staged changes; CI runs it on the whole history).
+
+title = "Antecedent gitleaks configuration"
+
+[extend]
+useDefault = true
+
+# Private key material in any form, including keys pasted without their PEM header line.
+[[rules]]
+id = "private-key-block"
+description = "Private key material (PEM, OpenSSH, PGP)"
+regex = '''-----BEGIN[ A-Z0-9_-]{0,100}PRIVATE KEY( BLOCK)?-----'''
+keywords = ["private key"]
+tags = ["key", "antecedent"]
+
+# A local home folder leaks a user name, and often where private drafts live.
+[[rules]]
+id = "local-home-path"
+description = "Absolute path into a user's home folder"
+regex = '''/(?:Users|home)/([A-Za-z][A-Za-z0-9._-]{1,40})/'''
+secretGroup = 1
+keywords = ["users/", "home/"]
+tags = ["privacy", "antecedent"]
+[[rules.allowlists]]
+regexTarget = "match"
+regexes = ['''/(?:Users|home)/(?:runner|user|you|example)/''']
+
+# Headers that law firms and inventors put on drafts that must stay private.
+[[rules]]
+id = "confidential-draft-marker"
+description = "Confidentiality marker of a private draft"
+regex = '''(?i)\b(?:privileged\s*(?:&|and)\s*confidential|attorney[- ]client\s+privileged|confidential\s*[-:–]\s*(?:draft|not\s+for\s+(?:publication|distribution)))\b'''
+keywords = ["privileged", "confidential"]
+tags = ["confidentiality", "antecedent"]
+
+# API keys for the optional search sources, if someone writes one into a file.
+[[rules]]
+id = "openalex-api-key"
+description = "OpenAlex API key assigned in a file"
+regex = '''(?i)openalex_api_key\s*[=:]\s*["']?([A-Za-z0-9]{16,})'''
+secretGroup = 1
+keywords = ["openalex_api_key"]
+tags = ["key", "antecedent"]
+
+# What is fine: USPTO application and patent numbers (63/123,456; 19/123,456; PCT/US2027/012345;
+# 10,123,456), ST.96 identifiers and the made-up example data. None of this is secret, but long
+# digit runs can look like tokens to generic rules.
+[[allowlists]]
+description = "Patent numbers and made-up example data"
+regexTarget = "match"
+regexes = [
+  '''\b(?:6[0-3]|1[0-9]|29)/\d{3},\d{3}\b''',
+  '''\bPCT/[A-Z]{2}\d{4}/\d{6}\b''',
+  '''\b[A-Z]{2}\d{6,11}[A-Z]\d?\b''',
+  '''\b\d{1,2},\d{3},\d{3}\b''',
+]
+
+[[allowlists]]
+description = "Pinned SHA-256 sums of downloads, and recorded test answers"
+paths = [
+  '''^scripts/xmlcalabash\.lock$''',
+  '''^examples/recorded/''',
+]

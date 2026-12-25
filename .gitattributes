@@ -1,0 +1,15 @@
+* text=auto eol=lf
+
+*.pdf   binary
+*.docx  binary
+*.png   binary
+*.jpg   binary
+*.zip   binary
+
+*.xml   text diff=html
+*.xsl   text
+*.xsd   text
+*.sch   text
+*.xpl   text
+*.xq    text
+*.sh    text eol=lf

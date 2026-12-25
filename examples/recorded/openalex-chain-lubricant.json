@@ -1,0 +1,21 @@
+{
+ "_comment": "A made-up answer in the shape pyalex returns from OpenAlex, for the tests. Titles and authors are invented.",
+ "database": "OpenAlex",
+ "system": "pyalex (recorded answer)",
+ "total": 42,
+ "request": "chain lubricant wear",
+ "results": [
+  {"id": "https://openalex.example.invalid/W1", "doi": "https://doi.example.invalid/10.0000/chain.1",
+   "display_name": "Wear of bicycle roller chains under wax and oil lubrication",
+   "publication_date": "2021-06-01",
+   "authorships": [{"author": {"display_name": "Rowan Sprocket"}}, {"author": {"display_name": "Kim Derailleur"}}],
+   "primary_location": {"source": {"display_name": "Journal of Imaginary Tribology"}},
+   "biblio": {"volume": "12", "issue": "3", "first_page": "101", "last_page": "112"}},
+  {"id": "https://openalex.example.invalid/W2", "doi": null,
+   "display_name": "Evaporation rates of isoparaffin carriers",
+   "publication_date": "2019-02-14",
+   "authorships": [{"author": {"display_name": "Lee Cassette"}}],
+   "primary_location": {"source": {"display_name": "Made-up Proceedings on Coatings"}},
+   "biblio": {"volume": null, "issue": null, "first_page": null, "last_page": null}}
+ ]
+}

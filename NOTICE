@@ -1,0 +1,108 @@
+Antecedent
+Copyright 2026 The Antecedent Authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE). It includes the
+third-party material listed below, under the terms given for each.
+
+-------------------------------------------------------------------------------
+1. SchXslt2 1.11.3
+   src/antecedent/xml/vendor/schxslt2/transpile.xsl
+   https://codeberg.org/SchXslt/schxslt2
+   MIT License; the full text is in src/antecedent/xml/vendor/schxslt2/LICENSE:
+
+   Copyright (c) David Maus
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+-------------------------------------------------------------------------------
+2. W3C PROV-XML schemas and the XML namespace schema
+   src/antecedent/xml/schemas/prov/prov.xsd, prov-core.xsd, prov-dictionary.xsd,
+   prov-links.xsd   from https://www.w3.org/ns/prov.xsd and https://www.w3.org/ns/ (PROV-XML,
+                    W3C Working Group Note, 30 April 2013)
+   src/antecedent/xml/schemas/prov/xml.xsd   from https://www.w3.org/2001/xml.xsd
+
+   Copyright (c) 2013 World Wide Web Consortium (W3C(R), MIT, ERCIM, Keio, Beihang)
+   and the copyright holders named in those files.
+   They are used under the W3C Software and Document License,
+   https://www.w3.org/copyright/software-license-2023/ :
+
+   License
+
+   By obtaining and/or copying this work, you (the licensee) agree that you have read,
+   understood, and will comply with the following terms and conditions.
+
+   Permission to copy, modify, and distribute this work, with or without modification,
+   for any purpose and without fee or royalty is hereby granted, provided that you include
+   the following on ALL copies of the work or portions thereof, including modifications:
+
+   - The full text of this NOTICE in a location viewable to users of the redistributed or
+     derivative work.
+   - Any pre-existing intellectual property disclaimers, notices, or terms and conditions.
+     If none exist, the W3C software and document short notice should be included.
+   - Notice of any changes or modifications, through a copyright statement on the new code
+     or document such as "This software or document includes material copied from or
+     derived from [title and URI of the W3C document]. Copyright (c) [$year-of-document]
+     World Wide Web Consortium. https://www.w3.org/copyright/software-license-2023/"
+
+   Disclaimers
+
+   THIS WORK IS PROVIDED "AS IS," AND COPYRIGHT HOLDERS MAKE NO REPRESENTATIONS OR
+   WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO, WARRANTIES OF
+   MERCHANTABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE OF THE SOFTWARE
+   OR DOCUMENT WILL NOT INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR OTHER
+   RIGHTS.
+
+   COPYRIGHT HOLDERS WILL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, SPECIAL OR CONSEQUENTIAL
+   DAMAGES ARISING OUT OF ANY USE OF THE SOFTWARE OR DOCUMENT.
+
+   The name and trademarks of copyright holders may NOT be used in advertising or publicity
+   pertaining to the work without specific, written prior permission. Title to copyright
+   in this work will at all times remain with copyright holders.
+
+   Changes: prov-core.xsd imports xml.xsd from this folder instead of from w3.org, so that
+   validation works offline. The files are otherwise unchanged.
+
+-------------------------------------------------------------------------------
+3. United States Patent and Trademark Office (USPTO) files
+   src/antecedent/xml/vendor/uspto/us-ids-v20.xsd
+        the USPTO's schema for information disclosure statements (IDS XML)
+   src/antecedent/xml/vendor/uspto/sb0008pc-PTO-SB-08-03-26.pdf
+        form PTO/SB/08, Information Disclosure Statement by Applicant
+   src/antecedent/xml/vendor/uspto/Initial-Filing-Template-August-2025.docx
+        the USPTO's DOCX template for an initial filing
+   src/antecedent/xml/vendor/uspto/supported-fonts-March-2026.csv
+        the USPTO's list of fonts supported in DOCX filings
+
+   These are works of the United States Government, prepared by USPTO staff as part
+   of their official duties. Under 17 U.S.C. 105 they are not subject to copyright
+   protection in the United States. They are included for convenience, and their
+   inclusion does not imply endorsement by the USPTO.
+
+   Changes: the document-management properties (docProps/custom.xml) were removed from the
+   DOCX template. The other files are unchanged. See src/antecedent/xml/vendor/uspto/SOURCE.md.
+
+-------------------------------------------------------------------------------
+4. Not included: WIPO ST.96 XML schemas
+   The WIPO ST.96 schemas are not redistributed here. scripts/fetch-schemas.sh downloads
+   them from https://www.wipo.int/standards/en/st96/ and checks their SHA-256.
+
+5. Not included: Saxon-HE, XML Calabash, BaseX
+   scripts/install-tools.sh downloads them from their publishers and checks their SHA-256.
+   Saxon-HE is licensed under the Mozilla Public License 2.0, XML Calabash under the MIT
+   License (with dependencies under their own licences) and BaseX under the BSD 3-Clause License.

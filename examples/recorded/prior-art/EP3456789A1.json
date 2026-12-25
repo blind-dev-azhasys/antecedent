@@ -1,0 +1,16 @@
+{
+ "_comment": "A made-up document in the shape patent-client-agents returns, for the example and the tests.",
+ "patent_number": "EP3456789A1",
+ "kind_code": "A1",
+ "title": "Solvent-borne paraffin dressing for drive chains",
+ "abstract": "A paraffin dressing in a volatile solvent for drive chains.",
+ "filing_date": "2018-09-11",
+ "priority_date": "2017-09-12",
+ "publication_date": "2019-03-20",
+ "grant_date": null,
+ "original_assignee": "Imaginary Lubricants GmbH",
+ "inventors": ["Alex Kettenblatt"],
+ "claims": ["1. A dressing for a drive chain comprising a paraffin wax dissolved in a volatile solvent."],
+ "description": "A paraffin wax dissolved in a volatile solvent is brushed onto a drive chain.",
+ "pdf_url": null
+}

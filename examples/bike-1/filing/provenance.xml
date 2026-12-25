@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- W3C PROV-XML: where the numbers of the made-up example BIKE-1 came from. -->
+<prov:document xmlns:prov="http://www.w3.org/ns/prov#"
+               xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xmlns:ex="urn:x-antecedent:example:bike-1">
+  <prov:entity prov:id="ex:table-1">
+    <prov:label>Table 1: composition of the chain lubricant, by weight</prov:label>
+  </prov:entity>
+  <prov:entity prov:id="ex:drip-interval">
+    <prov:label>Drip intervals of about 300 km (dry) and 150 km (wet)</prov:label>
+  </prov:entity>
+  <prov:entity prov:id="ex:bench-notes">
+    <prov:label>Bench notes of the mixing trials (made up)</prov:label>
+  </prov:entity>
+  <prov:entity prov:id="ex:ride-log">
+    <prov:label>Ride log of the road trials (made up)</prov:label>
+  </prov:entity>
+  <prov:activity prov:id="ex:mixing-trials">
+    <prov:startTime>2026-10-01T09:00:00Z</prov:startTime>
+    <prov:endTime>2026-10-20T17:00:00Z</prov:endTime>
+  </prov:activity>
+  <prov:agent prov:id="ex:first-inventor">
+    <prov:label>The first inventor</prov:label>
+    <prov:type xsi:type="xsd:QName">prov:Person</prov:type>
+  </prov:agent>
+  <prov:wasGeneratedBy>
+    <prov:entity prov:ref="ex:bench-notes"/>
+    <prov:activity prov:ref="ex:mixing-trials"/>
+  </prov:wasGeneratedBy>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="ex:table-1"/>
+    <prov:usedEntity prov:ref="ex:bench-notes"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="ex:drip-interval"/>
+    <prov:usedEntity prov:ref="ex:ride-log"/>
+  </prov:wasDerivedFrom>
+  <prov:wasAttributedTo>
+    <prov:entity prov:ref="ex:table-1"/>
+    <prov:agent prov:ref="ex:first-inventor"/>
+  </prov:wasAttributedTo>
+</prov:document>

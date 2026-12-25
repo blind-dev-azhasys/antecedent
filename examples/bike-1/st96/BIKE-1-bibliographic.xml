@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pat:BibliographicData xmlns:com="http://www.wipo.int/standards/XMLSchema/ST96/Common"
+                       xmlns:pat="http://www.wipo.int/standards/XMLSchema/ST96/Patent"
+                       com:st96Version="V10_0"
+                       com:officeCode="US">
+   <pat:ApplicationIdentification>
+      <com:IPOfficeCode>US</com:IPOfficeCode>
+      <com:ApplicationNumber>
+         <com:ApplicationNumberText>63/900,001</com:ApplicationNumberText>
+      </com:ApplicationNumber>
+      <com:ApplicantFileReference>BIKE-1</com:ApplicantFileReference>
+      <pat:FilingDate>2026-12-28</pat:FilingDate>
+   </pat:ApplicationIdentification>
+   <pat:InventionTitleBag>
+      <pat:InventionTitle com:languageCode="en">A LUBRICANT FOR BICYCLE CHAINS</pat:InventionTitle>
+   </pat:InventionTitleBag>
+   <pat:ClaimTotalQuantity>6</pat:ClaimTotalQuantity>
+   <pat:PartyBag>
+      <pat:ApplicantBag>
+         <pat:Applicant com:sequenceNumber="1">
+            <com:Contact>
+               <com:Name>
+                  <com:PersonName>
+                     <com:PersonStructuredName>
+                        <com:FirstName>Ada</com:FirstName>
+                        <com:LastName>Example</com:LastName>
+                     </com:PersonStructuredName>
+                  </com:PersonName>
+               </com:Name>
+            </com:Contact>
+         </pat:Applicant>
+      </pat:ApplicantBag>
+      <pat:InventorBag>
+         <pat:Inventor com:sequenceNumber="1">
+            <com:Contact>
+               <com:Name>
+                  <com:PersonName>
+                     <com:PersonStructuredName>
+                        <com:FirstName>Ada</com:FirstName>
+                        <com:LastName>Example</com:LastName>
+                     </com:PersonStructuredName>
+                  </com:PersonName>
+               </com:Name>
+            </com:Contact>
+         </pat:Inventor>
+      </pat:InventorBag>
+   </pat:PartyBag>
+   <com:FilingLanguageCode>en</com:FilingLanguageCode>
+</pat:BibliographicData>

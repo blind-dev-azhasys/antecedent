@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pat:SearchReport xmlns:com="http://www.wipo.int/standards/XMLSchema/ST96/Common"
+                  xmlns:pat="http://www.wipo.int/standards/XMLSchema/ST96/Patent"
+                  com:st96Version="V10_0"
+                  com:languageCode="en"
+                  pat:searchKindCategory="National search">
+   <pat:ApplicationIdentification>
+      <com:IPOfficeCode>US</com:IPOfficeCode>
+      <com:ApplicationNumber>
+         <com:ApplicationNumberText>63/900,001</com:ApplicationNumberText>
+      </com:ApplicationNumber>
+      <com:ApplicantFileReference>BIKE-1</com:ApplicantFileReference>
+      <pat:FilingDate>2026-12-28</pat:FilingDate>
+   </pat:ApplicationIdentification>
+   <pat:ApplicantBag>
+      <pat:Applicant>
+         <com:Contact>
+            <com:Name>
+               <com:PersonName>
+                  <com:PersonStructuredName>
+                     <com:FirstName>Ada</com:FirstName>
+                     <com:LastName>Example</com:LastName>
+                  </com:PersonStructuredName>
+               </com:PersonName>
+            </com:Name>
+         </com:Contact>
+      </pat:Applicant>
+   </pat:ApplicantBag>
+   <pat:SearchCompleteDate>2026-12-25</pat:SearchCompleteDate>
+   <com:MailDate>2026-12-25</com:MailDate>
+   <pat:ReportBasis>
+      <pat:LanguageBasis>
+         <pat:FilingLanguageIndicator>true</pat:FilingLanguageIndicator>
+      </pat:LanguageBasis>
+   </pat:ReportBasis>
+   <pat:EstablishedInventionTitle>
+      <pat:InventionTitle com:languageCode="en">A LUBRICANT FOR BICYCLE CHAINS</pat:InventionTitle>
+   </pat:EstablishedInventionTitle>
+   <pat:SearchData>
+      <pat:PatentClassificationBag>
+         <pat:CPCClassificationBag>
+            <pat:SearchFieldCPCSymbolText>B62J 31/00</pat:SearchFieldCPCSymbolText>
+            <pat:SearchFieldCPCSymbolText>C10M 101/00</pat:SearchFieldCPCSymbolText>
+         </pat:CPCClassificationBag>
+      </pat:PatentClassificationBag>
+      <pat:SearchFieldBag>
+         <pat:SearchedMinimumDocumentation>
+            <pat:IPCClassification>
+               <com:Edition>2026.01</com:Edition>
+               <pat:MainClassification>B62J</pat:MainClassification>
+            </pat:IPCClassification>
+         </pat:SearchedMinimumDocumentation>
+         <pat:SearchedMinimumDocumentation>
+            <pat:IPCClassification>
+               <com:Edition>2026.01</com:Edition>
+               <pat:MainClassification>C10M</pat:MainClassification>
+            </pat:IPCClassification>
+         </pat:SearchedMinimumDocumentation>
+         <pat:SearchedDatabase>
+            <pat:DatabaseName>Google Patents (with Google Scholar)</pat:DatabaseName>
+            <pat:DatabaseQueryText>chain wax lubricant (run 2026-12-25T11:51:13+00:00)</pat:DatabaseQueryText>
+            <pat:FoundDocumentQuantity>1234</pat:FoundDocumentQuantity>
+            <pat:ViewedDocumentQuantity>4</pat:ViewedDocumentQuantity>
+            <pat:SearchSystemName>patent-client-agents (recorded answer)</pat:SearchSystemName>
+            <pat:ReferenceCitationSequenceNumber>1 2 3 4</pat:ReferenceCitationSequenceNumber>
+         </pat:SearchedDatabase>
+      </pat:SearchFieldBag>
+      <pat:ReferenceCitationBag>
+         <pat:ReferenceCitation com:sequenceNumber="1"
+                                pat:citedPhaseCategory="Search"
+                                pat:citingPartyCategory="Applicant">
+            <com:PatentCitation>
+               <com:CitedPatentDocumentIdentification>
+                  <com:IPOfficeCode>US</com:IPOfficeCode>
+                  <com:DocumentNumber>9876543</com:DocumentNumber>
+                  <com:PatentDocumentKindCode>B2</com:PatentDocumentKindCode>
+                  <com:PatentDocumentDate>2018-01-09</com:PatentDocumentDate>
+               </com:CitedPatentDocumentIdentification>
+            </com:PatentCitation>
+            <com:CommentText>Drip-feed wax emulsion for roller chains. https://patents.example.invalid/US9876543B2</com:CommentText>
+         </pat:ReferenceCitation>
+         <pat:ReferenceCitation com:sequenceNumber="2"
+                                pat:citedPhaseCategory="Search"
+                                pat:citingPartyCategory="Applicant">
+            <com:PatentCitation>
+               <com:CitedPatentDocumentIdentification>
+                  <com:IPOfficeCode>EP</com:IPOfficeCode>
+                  <com:DocumentNumber>3456789</com:DocumentNumber>
+                  <com:PatentDocumentKindCode>A1</com:PatentDocumentKindCode>
+                  <com:PatentDocumentDate>2019-03-20</com:PatentDocumentDate>
+               </com:CitedPatentDocumentIdentification>
+            </com:PatentCitation>
+            <com:CommentText>Solvent-borne paraffin dressing for drive chains. https://patents.example.invalid/EP3456789A1</com:CommentText>
+         </pat:ReferenceCitation>
+         <pat:ReferenceCitation com:sequenceNumber="3"
+                                pat:citedPhaseCategory="Search"
+                                pat:citingPartyCategory="Applicant">
+            <com:PatentCitation>
+               <com:CitedPatentDocumentIdentification>
+                  <com:IPOfficeCode>US</com:IPOfficeCode>
+                  <com:DocumentNumber>20200123456</com:DocumentNumber>
+                  <com:PatentDocumentKindCode>A1</com:PatentDocumentKindCode>
+                  <com:PatentDocumentDate>2020-04-23</com:PatentDocumentDate>
+               </com:CitedPatentDocumentIdentification>
+            </com:PatentCitation>
+            <com:CommentText>Chain applicator with metering wick. https://patents.example.invalid/US20200123456A1</com:CommentText>
+         </pat:ReferenceCitation>
+         <pat:ReferenceCitation com:sequenceNumber="4"
+                                pat:citedPhaseCategory="Search"
+                                pat:citingPartyCategory="Applicant">
+            <com:NPLCitation>
+               <com:NPLCitationText>Dry-film lubricants for exposed chain drives (2017). https://scholar.example.invalid/1001</com:NPLCitationText>
+            </com:NPLCitation>
+         </pat:ReferenceCitation>
+      </pat:ReferenceCitationBag>
+   </pat:SearchData>
+</pat:SearchReport>

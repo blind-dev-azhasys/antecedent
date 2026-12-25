@@ -1,0 +1,48 @@
+name: Bug report
+description: Something does not work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. **Do not paste text, claims, figures, search queries or docket
+        numbers from a real, unfiled application.** Public issues are publications. Reproduce the
+        problem with a made-up example, for instance by editing `examples/bike-1/filing/specification.md`.
+        To report a security problem, use the Security tab instead (see SECURITY.md).
+  - type: checkboxes
+    id: confidentiality
+    attributes:
+      label: Confidentiality
+      options:
+        - label: This report contains no unfiled patent text (only made-up examples).
+          required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The command you ran, what you expected and what happened instead.
+      placeholder: |
+        antecedent -w examples check BIKE-1
+        expected: ... / got: ...
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+      description: A minimal, made-up specification or record that shows the problem.
+      render: markdown
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: The full output. Remove any home-folder paths or names you do not want public.
+      render: text
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Output of `antecedent --version` and `antecedent doctor`, the OS, and `java -version`.
+      render: text
+    validations:
+      required: true
